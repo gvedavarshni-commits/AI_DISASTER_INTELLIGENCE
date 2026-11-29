@@ -236,7 +236,11 @@ AI Disaster Intelligence helps users submit emergency reports and enables review
 
 This project is developed for educational and demonstration purposes. It is not a replacement for official emergency services.
 
+## 📸 Application Screenshots
 
+### Home Page
+
+![AI Disaster Intelligence Home Page](screenshots/home.png)
 
 
 
