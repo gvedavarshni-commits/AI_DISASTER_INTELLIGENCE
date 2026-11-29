@@ -121,4 +121,123 @@ GitHub: https://github.com/gvedavarshni-commits
 
 ---
 
-⭐ If you find this project interesting, consider starring the repository!
+
+
+
+An AI-powered disaster reporting and intelligence system designed to collect, classify, monitor, and manage disaster-related incidents.
+
+
+
+\## Project Overview
+
+
+
+AI Disaster Intelligence helps users submit emergency reports and enables reviewers to monitor incidents through a centralized dashboard and map.
+
+
+
+\## Key Features
+
+
+
+\- Emergency incident reporting
+
+\- Machine learning-based incident classification
+
+\- Duplicate report detection
+
+\- Location identification
+
+\- Risk and priority calculation
+
+\- Interactive disaster map
+
+\- Incident dashboard
+
+\- Human report verification
+
+\- SQLite database integration
+
+
+
+\## Technologies Used
+
+
+
+\- Python
+
+\- Streamlit
+
+\- Machine Learning
+
+\- Pandas
+
+\- SQLite
+
+\- Folium
+
+\- Streamlit-Folium
+
+
+
+\## How to Run
+
+
+
+1\. Clone the repository:
+
+
+
+&#x20;  `git clone https://github.com/gvedavarshni-commits/AI\_DISASTER\_INTELLIGENCE.git`
+
+
+
+2\. Open the project folder:
+
+
+
+&#x20;  `cd AI\_DISASTER\_INTELLIGENCE`
+
+
+
+3\. Install the required dependencies:
+
+
+
+&#x20;  `pip install -r requirements.txt`
+
+
+
+4\. Run the application:
+
+
+
+&#x20;  `streamlit run app.py`
+
+
+
+\## Future Enhancements
+
+
+
+\- Real-time disaster alerts
+
+\- Improved prediction models
+
+\- Live weather information
+
+\- Emergency response integration
+
+
+
+\## Disclaimer
+
+
+
+This project is developed for educational and demonstration purposes. It is not a replacement for official emergency services.
+
+
+
+
+
+
