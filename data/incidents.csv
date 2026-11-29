@@ -1,0 +1,26 @@
+report,incident_type,urgency
+People trapped in flood water,Flood,Critical
+Heavy rain caused flooding,Flood,High
+Water entered houses,Flood,High
+Flood water on street,Flood,Medium
+Massive flood destroyed homes,Flood,Critical
+Huge landslide blocked highway,Landslide,Critical
+Landslide blocked the road,Landslide,High
+Small landslide near road,Landslide,Medium
+Rockfall reported near hill,Landslide,Medium
+Major landslide trapped vehicles,Landslide,Critical
+Building caught fire with people trapped,Fire,Critical
+Large fire destroyed building,Fire,Critical
+Small fire in empty area,Fire,Medium
+Smoke from building reported,Fire,Medium
+Minor fire near roadside,Fire,Low
+Earthquake damaged houses,Earthquake,High
+Strong earthquake collapsed buildings,Earthquake,Critical
+Small earthquake felt by residents,Earthquake,Medium
+Strong cyclone damaged roofs,Cyclone,High
+Major cyclone destroyed houses,Cyclone,Critical
+Cyclone warning with strong winds,Cyclone,Medium
+Minor road accident,Accident,Medium
+Major accident with injured people,Accident,Critical
+Vehicle crash blocked road,Accident,High
+Small vehicle accident,Accident,Low
